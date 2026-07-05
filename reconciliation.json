@@ -1,0 +1,1425 @@
+[
+  {
+    "receipt_id": "lc_0005.pdf",
+    "flow": "IN",
+    "counterparty": "Li Fung Trading",
+    "status": "Matched",
+    "matched_bank_line_id": "BL0003",
+    "confidence_score": 0.92,
+    "reason": "Matched to BL0003 (confirmed by exact reference + amount): reference LC-SCB-8823166 = bank LC8823166; amount USD 120,000.00 matches exactly; 6-day settlement lag. Confidence 0.92.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 0.657,
+      "name": 0.419,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "USD 120,000.00",
+        "bank": "USD 120,000.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 0.419,
+        "matched_against": "LI & FUNG TRDG LTD  INV GW20260771",
+        "counterparty_doc": "Li Fung Trading"
+      },
+      "reference": {
+        "doc": "LC-SCB-8823166",
+        "bank": "LC8823166",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-05",
+        "bank": "2026-06-11",
+        "gap_days": 6
+      },
+      "bank_line": {
+        "amount": 120000.0,
+        "currency": "USD",
+        "direction": "CR",
+        "date": "2026-06-11",
+        "counterparty": "LI & FUNG TRDG LTD  INV GW20260771",
+        "details": "DOC CREDIT PROCEEDS  LI & FUNG TRDG LTD  INV GW20260771"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0003",
+        "confidence": 0.92,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.657,
+          "name": 0.419,
+          "reference": 1.0
+        },
+        "gap_days": 6,
+        "evidence": {
+          "amount": {
+            "doc": "USD 120,000.00",
+            "bank": "USD 120,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 0.419,
+            "matched_against": "LI & FUNG TRDG LTD  INV GW20260771",
+            "counterparty_doc": "Li Fung Trading"
+          },
+          "reference": {
+            "doc": "LC-SCB-8823166",
+            "bank": "LC8823166",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-05",
+            "bank": "2026-06-11",
+            "gap_days": 6
+          },
+          "bank_line": {
+            "amount": 120000.0,
+            "currency": "USD",
+            "direction": "CR",
+            "date": "2026-06-11",
+            "counterparty": "LI & FUNG TRDG LTD  INV GW20260771",
+            "details": "DOC CREDIT PROCEEDS  LI & FUNG TRDG LTD  INV GW20260771"
+          }
+        }
+      },
+      {
+        "line_id": "BL0011",
+        "confidence": 0.2444,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.0,
+          "name": 0.222,
+          "reference": 0.571
+        },
+        "gap_days": 14,
+        "evidence": {
+          "amount": {
+            "doc": "USD 120,000.00",
+            "bank": "USD 8,900.00",
+            "fx_explained": false,
+            "pct": 0.9258333333333333
+          },
+          "name": {
+            "score": 0.222,
+            "matched_against": "SUNRISE IMPORTS LLC  INV 5521",
+            "counterparty_doc": "Li Fung Trading"
+          },
+          "reference": {
+            "doc": "LC-SCB-8823166",
+            "bank": "TT88213",
+            "score": 0.571
+          },
+          "date": {
+            "doc": "2026-06-05",
+            "bank": "2026-06-19",
+            "gap_days": 14
+          },
+          "bank_line": {
+            "amount": 8900.0,
+            "currency": "USD",
+            "direction": "CR",
+            "date": "2026-06-19",
+            "counterparty": "SUNRISE IMPORTS LLC  INV 5521",
+            "details": "INWARD TT  SUNRISE IMPORTS LLC  INV 5521"
+          }
+        }
+      },
+      {
+        "line_id": "BL0017",
+        "confidence": 0.12,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.0,
+          "name": 0.25,
+          "reference": 0.2
+        },
+        "gap_days": 21,
+        "evidence": {
+          "amount": {
+            "doc": "USD 120,000.00",
+            "bank": "USD 30,000.00",
+            "fx_explained": false,
+            "pct": 0.75
+          },
+          "name": {
+            "score": 0.25,
+            "matched_against": "PACIFIC RESELLERS PTE  DEPOSIT",
+            "counterparty_doc": "Li Fung Trading"
+          },
+          "reference": {
+            "doc": "LC-SCB-8823166",
+            "bank": "TT90011",
+            "score": 0.2
+          },
+          "date": {
+            "doc": "2026-06-05",
+            "bank": "2026-06-26",
+            "gap_days": 21
+          },
+          "bank_line": {
+            "amount": 30000.0,
+            "currency": "USD",
+            "direction": "CR",
+            "date": "2026-06-26",
+            "counterparty": "PACIFIC RESELLERS PTE  DEPOSIT",
+            "details": "INWARD TT  PACIFIC RESELLERS PTE  DEPOSIT"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "lc_0010.pdf",
+    "flow": "OUT",
+    "counterparty": "Mita Electric Components",
+    "status": "Matched",
+    "matched_bank_line_id": "BL0008",
+    "confidence_score": 0.92,
+    "reason": "Matched to BL0008 (confirmed by exact reference + amount): reference LC-BOCHK-77120 = bank LC77120; amount USD 95,000.00 matches exactly; 2-day settlement lag. Confidence 0.92.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 0.886,
+      "name": 0.286,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "USD 95,000.00",
+        "bank": "USD 95,000.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 0.286,
+        "matched_against": "MITA ELEC COMPONENTS  PO GW4478",
+        "counterparty_doc": "Mita Electric Components"
+      },
+      "reference": {
+        "doc": "LC-BOCHK-77120",
+        "bank": "LC77120",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-14",
+        "bank": "2026-06-16",
+        "gap_days": 2
+      },
+      "bank_line": {
+        "amount": 95000.0,
+        "currency": "USD",
+        "direction": "DR",
+        "date": "2026-06-16",
+        "counterparty": "MITA ELEC COMPONENTS  PO GW4478",
+        "details": "IMPORT LC SETTLEMENT  MITA ELEC COMPONENTS  PO GW4478"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0008",
+        "confidence": 0.92,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.886,
+          "name": 0.286,
+          "reference": 1.0
+        },
+        "gap_days": 2,
+        "evidence": {
+          "amount": {
+            "doc": "USD 95,000.00",
+            "bank": "USD 95,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 0.286,
+            "matched_against": "MITA ELEC COMPONENTS  PO GW4478",
+            "counterparty_doc": "Mita Electric Components"
+          },
+          "reference": {
+            "doc": "LC-BOCHK-77120",
+            "bank": "LC77120",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-14",
+            "bank": "2026-06-16",
+            "gap_days": 2
+          },
+          "bank_line": {
+            "amount": 95000.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-16",
+            "counterparty": "MITA ELEC COMPONENTS  PO GW4478",
+            "details": "IMPORT LC SETTLEMENT  MITA ELEC COMPONENTS  PO GW4478"
+          }
+        }
+      },
+      {
+        "line_id": "BL0012",
+        "confidence": 0.1835,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.6,
+          "name": 0.146
+        },
+        "gap_days": 7,
+        "evidence": {
+          "amount": {
+            "doc": "USD 95,000.00",
+            "bank": "USD 30,930.00",
+            "fx_explained": false,
+            "pct": 0.6744210526315789
+          },
+          "name": {
+            "score": 0.146,
+            "matched_against": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "counterparty_doc": "Mita Electric Components"
+          },
+          "reference": {
+            "doc": "LC-BOCHK-77120",
+            "bank": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "score": null
+          },
+          "date": {
+            "doc": "2026-06-14",
+            "bank": "2026-06-21",
+            "gap_days": 7
+          },
+          "bank_line": {
+            "amount": 30930.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-21",
+            "counterparty": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "details": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0001.pdf",
+    "flow": "OUT",
+    "counterparty": "Yamada Precision Industry",
+    "status": "Matched",
+    "matched_bank_line_id": "BL0004",
+    "confidence_score": 0.92,
+    "reason": "Matched to BL0004 (confirmed by exact reference + amount): reference TTJP-2606-0091 = bank TTJP26060091; amount JPY 5,200,000.00 matches exactly; 2-day settlement lag. Confidence 0.92.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 0.886,
+      "name": 0.233,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "JPY 5,200,000.00",
+        "bank": "JPY 5,200,000.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 0.233,
+        "matched_against": "YAMADA PRECISION IND CO LTD  PO GW4471",
+        "counterparty_doc": "Yamada Precision Industry"
+      },
+      "reference": {
+        "doc": "TTJP-2606-0091",
+        "bank": "TTJP26060091",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-10",
+        "bank": "2026-06-12",
+        "gap_days": 2
+      },
+      "bank_line": {
+        "amount": 5200000.0,
+        "currency": "JPY",
+        "direction": "DR",
+        "date": "2026-06-12",
+        "counterparty": "YAMADA PRECISION IND CO LTD  PO GW4471",
+        "details": "OUTWARD TT  YAMADA PRECISION IND CO LTD  PO GW4471"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0004",
+        "confidence": 0.92,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.886,
+          "name": 0.233,
+          "reference": 1.0
+        },
+        "gap_days": 2,
+        "evidence": {
+          "amount": {
+            "doc": "JPY 5,200,000.00",
+            "bank": "JPY 5,200,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 0.233,
+            "matched_against": "YAMADA PRECISION IND CO LTD  PO GW4471",
+            "counterparty_doc": "Yamada Precision Industry"
+          },
+          "reference": {
+            "doc": "TTJP-2606-0091",
+            "bank": "TTJP26060091",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-10",
+            "bank": "2026-06-12",
+            "gap_days": 2
+          },
+          "bank_line": {
+            "amount": 5200000.0,
+            "currency": "JPY",
+            "direction": "DR",
+            "date": "2026-06-12",
+            "counterparty": "YAMADA PRECISION IND CO LTD  PO GW4471",
+            "details": "OUTWARD TT  YAMADA PRECISION IND CO LTD  PO GW4471"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0002.pdf",
+    "flow": "OUT",
+    "counterparty": "Shenzhen Huaqiang Electronics",
+    "status": "Matched",
+    "matched_bank_line_id": "BL0007",
+    "confidence_score": 0.9914,
+    "reason": "Matched to BL0007 (confirmed by exact reference + amount): reference DH20260615 = bank DH20260615; amount CNY 680,000.00 matches exactly; name 'Shenzhen Huaqiang Electronics' ≈ bank text (100%); 1-day settlement lag. Confidence 0.99.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 0.943,
+      "name": 1.0,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "CNY 680,000.00",
+        "bank": "CNY 680,000.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 1.0,
+        "matched_against": "深圳市华强电子有限公司 货款 HT20260342",
+        "counterparty_doc": "Shenzhen Huaqiang Electronics"
+      },
+      "reference": {
+        "doc": "DH20260615",
+        "bank": "DH20260615",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-15",
+        "bank": "2026-06-16",
+        "gap_days": 1
+      },
+      "bank_line": {
+        "amount": 680000.0,
+        "currency": "CNY",
+        "direction": "DR",
+        "date": "2026-06-16",
+        "counterparty": "深圳市华强电子有限公司 货款 HT20260342",
+        "details": "电汇汇出 深圳市华强电子有限公司 货款 HT20260342"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0007",
+        "confidence": 0.9914,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.943,
+          "name": 1.0,
+          "reference": 1.0
+        },
+        "gap_days": 1,
+        "evidence": {
+          "amount": {
+            "doc": "CNY 680,000.00",
+            "bank": "CNY 680,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 1.0,
+            "matched_against": "深圳市华强电子有限公司 货款 HT20260342",
+            "counterparty_doc": "Shenzhen Huaqiang Electronics"
+          },
+          "reference": {
+            "doc": "DH20260615",
+            "bank": "DH20260615",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-15",
+            "bank": "2026-06-16",
+            "gap_days": 1
+          },
+          "bank_line": {
+            "amount": 680000.0,
+            "currency": "CNY",
+            "direction": "DR",
+            "date": "2026-06-16",
+            "counterparty": "深圳市华强电子有限公司 货款 HT20260342",
+            "details": "电汇汇出 深圳市华强电子有限公司 货款 HT20260342"
+          }
+        }
+      },
+      {
+        "line_id": "BL0016",
+        "confidence": 0.4249,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.429,
+          "name": 0.636,
+          "reference": 0.667
+        },
+        "gap_days": 9,
+        "evidence": {
+          "amount": {
+            "doc": "CNY 680,000.00",
+            "bank": "CNY 44,000.00",
+            "fx_explained": false,
+            "pct": 0.9352941176470588
+          },
+          "name": {
+            "score": 0.636,
+            "matched_against": "深圳市宏图物流有限公司 运费",
+            "counterparty_doc": "Shenzhen Huaqiang Electronics"
+          },
+          "reference": {
+            "doc": "DH20260615",
+            "bank": "LG20260624",
+            "score": 0.667
+          },
+          "date": {
+            "doc": "2026-06-15",
+            "bank": "2026-06-24",
+            "gap_days": 9
+          },
+          "bank_line": {
+            "amount": 44000.0,
+            "currency": "CNY",
+            "direction": "DR",
+            "date": "2026-06-24",
+            "counterparty": "深圳市宏图物流有限公司 运费",
+            "details": "电汇汇出 深圳市宏图物流有限公司 运费"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0003.pdf",
+    "flow": "OUT",
+    "counterparty": "Dongguan Precision Hardware Manufacturing",
+    "status": "Matched",
+    "matched_bank_line_id": "BL0009",
+    "confidence_score": 0.92,
+    "reason": "Matched to BL0009 (confirmed by exact reference + amount): reference TTHK-2606-3320 = bank TTHK26063320; amount USD 42,000.00 settles to HKD 327,600.00 at the 7.8 FX rate on file (exact); 0-day settlement lag. Confidence 0.92.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 1.0,
+      "name": 0.219,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "USD 42,000.00",
+        "bank": "HKD 327,600.00",
+        "fx_explained": true,
+        "pct": 0.0,
+        "fx_expected": "HKD 327,600.00",
+        "fx_rate": 7.8
+      },
+      "name": {
+        "score": 0.219,
+        "matched_against": "DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489",
+        "counterparty_doc": "Dongguan Precision Hardware Manufacturing"
+      },
+      "reference": {
+        "doc": "TTHK-2606-3320",
+        "bank": "TTHK26063320",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-17",
+        "bank": "2026-06-17",
+        "gap_days": 0
+      },
+      "bank_line": {
+        "amount": 327600.0,
+        "currency": "HKD",
+        "direction": "DR",
+        "date": "2026-06-17",
+        "counterparty": "DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489",
+        "details": "TT PYMT  DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0009",
+        "confidence": 0.92,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 1.0,
+          "name": 0.219,
+          "reference": 1.0
+        },
+        "gap_days": 0,
+        "evidence": {
+          "amount": {
+            "doc": "USD 42,000.00",
+            "bank": "HKD 327,600.00",
+            "fx_explained": true,
+            "pct": 0.0,
+            "fx_expected": "HKD 327,600.00",
+            "fx_rate": 7.8
+          },
+          "name": {
+            "score": 0.219,
+            "matched_against": "DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489",
+            "counterparty_doc": "Dongguan Precision Hardware Manufacturing"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3320",
+            "bank": "TTHK26063320",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-17",
+            "bank": "2026-06-17",
+            "gap_days": 0
+          },
+          "bank_line": {
+            "amount": 327600.0,
+            "currency": "HKD",
+            "direction": "DR",
+            "date": "2026-06-17",
+            "counterparty": "DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489",
+            "details": "TT PYMT  DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489"
+          }
+        }
+      },
+      {
+        "line_id": "BL0006",
+        "confidence": 0.5004,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.886,
+          "name": 0.164,
+          "reference": 0.957
+        },
+        "gap_days": -2,
+        "evidence": {
+          "amount": {
+            "doc": "USD 42,000.00",
+            "bank": "HKD 58,400.00",
+            "fx_explained": false,
+            "pct": 0.8217338217338217,
+            "fx_expected": "HKD 327,600.00",
+            "fx_rate": 7.8
+          },
+          "name": {
+            "score": 0.164,
+            "matched_against": "TT  NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455",
+            "counterparty_doc": "Dongguan Precision Hardware Manufacturing"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3320",
+            "bank": "TTHK26063301",
+            "score": 0.957
+          },
+          "date": {
+            "doc": "2026-06-17",
+            "bank": "2026-06-15",
+            "gap_days": -2
+          },
+          "bank_line": {
+            "amount": 58400.0,
+            "currency": "HKD",
+            "direction": "DR",
+            "date": "2026-06-15",
+            "counterparty": "NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455",
+            "details": "TT  NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455"
+          }
+        }
+      },
+      {
+        "line_id": "BL0008",
+        "confidence": 0.3252,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.943,
+          "name": 0.141,
+          "reference": 0.444
+        },
+        "gap_days": -1,
+        "evidence": {
+          "amount": {
+            "doc": "USD 42,000.00",
+            "bank": "USD 95,000.00",
+            "fx_explained": false,
+            "pct": 1.2619047619047619
+          },
+          "name": {
+            "score": 0.141,
+            "matched_against": "MITA ELEC COMPONENTS  PO GW4478",
+            "counterparty_doc": "Dongguan Precision Hardware Manufacturing"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3320",
+            "bank": "LC77120",
+            "score": 0.444
+          },
+          "date": {
+            "doc": "2026-06-17",
+            "bank": "2026-06-16",
+            "gap_days": -1
+          },
+          "bank_line": {
+            "amount": 95000.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-16",
+            "counterparty": "MITA ELEC COMPONENTS  PO GW4478",
+            "details": "IMPORT LC SETTLEMENT  MITA ELEC COMPONENTS  PO GW4478"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0004.pdf",
+    "flow": "OUT",
+    "counterparty": "Guangzhou Haoyu Plastics",
+    "status": "Flagged",
+    "matched_bank_line_id": "BL0012",
+    "confidence_score": 0.5753,
+    "reason": "Best candidate BL0012 (USD 30,930.00 on 2026-06-21 (GUANGZHOU HAOYU PLASTIC PRODUCTS)) scored 0.58, below the 0.85 auto-match threshold: amount is +3.1% off (USD 30,930.00 vs doc USD 30,000.00) with no FX rate on file; weak name match (24%); no reference on the bank line to confirm. Needs review.",
+    "subscores": {
+      "amount": 0.613,
+      "date": 0.943,
+      "name": 0.244
+    },
+    "evidence": {
+      "amount": {
+        "doc": "USD 30,000.00",
+        "bank": "USD 30,930.00",
+        "fx_explained": false,
+        "pct": 0.031
+      },
+      "name": {
+        "score": 0.244,
+        "matched_against": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+        "counterparty_doc": "Guangzhou Haoyu Plastics"
+      },
+      "reference": {
+        "doc": "TTHK-2606-3357",
+        "bank": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+        "score": null
+      },
+      "date": {
+        "doc": "2026-06-20",
+        "bank": "2026-06-21",
+        "gap_days": 1
+      },
+      "bank_line": {
+        "amount": 30930.0,
+        "currency": "USD",
+        "direction": "DR",
+        "date": "2026-06-21",
+        "counterparty": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+        "details": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0012",
+        "confidence": 0.5753,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.613,
+          "date": 0.943,
+          "name": 0.244
+        },
+        "gap_days": 1,
+        "evidence": {
+          "amount": {
+            "doc": "USD 30,000.00",
+            "bank": "USD 30,930.00",
+            "fx_explained": false,
+            "pct": 0.031
+          },
+          "name": {
+            "score": 0.244,
+            "matched_against": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "counterparty_doc": "Guangzhou Haoyu Plastics"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3357",
+            "bank": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "score": null
+          },
+          "date": {
+            "doc": "2026-06-20",
+            "bank": "2026-06-21",
+            "gap_days": 1
+          },
+          "bank_line": {
+            "amount": 30930.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-21",
+            "counterparty": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "details": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS"
+          }
+        }
+      },
+      {
+        "line_id": "BL0008",
+        "confidence": 0.25,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.771,
+          "name": 0.171,
+          "reference": 0.286
+        },
+        "gap_days": -4,
+        "evidence": {
+          "amount": {
+            "doc": "USD 30,000.00",
+            "bank": "USD 95,000.00",
+            "fx_explained": false,
+            "pct": 2.1666666666666665
+          },
+          "name": {
+            "score": 0.171,
+            "matched_against": "MITA ELEC COMPONENTS  PO GW4478",
+            "counterparty_doc": "Guangzhou Haoyu Plastics"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3357",
+            "bank": "LC77120",
+            "score": 0.286
+          },
+          "date": {
+            "doc": "2026-06-20",
+            "bank": "2026-06-16",
+            "gap_days": -4
+          },
+          "bank_line": {
+            "amount": 95000.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-16",
+            "counterparty": "MITA ELEC COMPONENTS  PO GW4478",
+            "details": "IMPORT LC SETTLEMENT  MITA ELEC COMPONENTS  PO GW4478"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0006.pdf",
+    "flow": "IN",
+    "counterparty": "Guangzhou Shengshi Trading",
+    "status": "Matched",
+    "matched_bank_line_id": "BL0010",
+    "confidence_score": 0.9914,
+    "reason": "Matched to BL0010 (confirmed by exact reference + amount): reference GZ20260618 = bank GZ20260618; amount CNY 355,000.00 matches exactly; name 'Guangzhou Shengshi Trading' ≈ bank text (100%); 1-day settlement lag. Confidence 0.99.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 0.943,
+      "name": 1.0,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "CNY 355,000.00",
+        "bank": "CNY 355,000.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 1.0,
+        "matched_against": "广州盛世商贸有限公司 货款 SO20260208",
+        "counterparty_doc": "Guangzhou Shengshi Trading"
+      },
+      "reference": {
+        "doc": "GZ20260618",
+        "bank": "GZ20260618",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-18",
+        "bank": "2026-06-19",
+        "gap_days": 1
+      },
+      "bank_line": {
+        "amount": 355000.0,
+        "currency": "CNY",
+        "direction": "CR",
+        "date": "2026-06-19",
+        "counterparty": "广州盛世商贸有限公司 货款 SO20260208",
+        "details": "境外汇入汇款 广州盛世商贸有限公司 货款 SO20260208"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0010",
+        "confidence": 0.9914,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.943,
+          "name": 1.0,
+          "reference": 1.0
+        },
+        "gap_days": 1,
+        "evidence": {
+          "amount": {
+            "doc": "CNY 355,000.00",
+            "bank": "CNY 355,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 1.0,
+            "matched_against": "广州盛世商贸有限公司 货款 SO20260208",
+            "counterparty_doc": "Guangzhou Shengshi Trading"
+          },
+          "reference": {
+            "doc": "GZ20260618",
+            "bank": "GZ20260618",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-18",
+            "bank": "2026-06-19",
+            "gap_days": 1
+          },
+          "bank_line": {
+            "amount": 355000.0,
+            "currency": "CNY",
+            "direction": "CR",
+            "date": "2026-06-19",
+            "counterparty": "广州盛世商贸有限公司 货款 SO20260208",
+            "details": "境外汇入汇款 广州盛世商贸有限公司 货款 SO20260208"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0007.pdf",
+    "flow": "IN",
+    "counterparty": "Kin Hing Electronics HK",
+    "status": "Flagged",
+    "matched_bank_line_id": "BL0013",
+    "confidence_score": 0.786,
+    "reason": "Two bank lines are both plausible — BL0013 (HKD 88,000.00 on 2026-06-22 (KIN HING ELECTRONICS (HK) LTD), conf 0.79) and BL0015 (HKD 88,000.00 on 2026-06-24 (KIN HING ENTERPRISE LTD), conf 0.76). Cannot determine a unique match; please confirm.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 1.0,
+      "name": 0.304
+    },
+    "evidence": {
+      "amount": {
+        "doc": "HKD 88,000.00",
+        "bank": "HKD 88,000.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 0.304,
+        "matched_against": "KIN HING ELECTRONICS (HK) LTD",
+        "counterparty_doc": "Kin Hing Electronics HK"
+      },
+      "reference": {
+        "doc": "TTHK-2606-4410",
+        "bank": "INWARD CREDIT  KIN HING ELECTRONICS (HK) LTD",
+        "score": null
+      },
+      "date": {
+        "doc": "2026-06-22",
+        "bank": "2026-06-22",
+        "gap_days": 0
+      },
+      "bank_line": {
+        "amount": 88000.0,
+        "currency": "HKD",
+        "direction": "CR",
+        "date": "2026-06-22",
+        "counterparty": "KIN HING ELECTRONICS (HK) LTD",
+        "details": "INWARD CREDIT  KIN HING ELECTRONICS (HK) LTD"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0013",
+        "confidence": 0.786,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 1.0,
+          "date": 1.0,
+          "name": 0.304
+        },
+        "gap_days": 0,
+        "evidence": {
+          "amount": {
+            "doc": "HKD 88,000.00",
+            "bank": "HKD 88,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 0.304,
+            "matched_against": "KIN HING ELECTRONICS (HK) LTD",
+            "counterparty_doc": "Kin Hing Electronics HK"
+          },
+          "reference": {
+            "doc": "TTHK-2606-4410",
+            "bank": "INWARD CREDIT  KIN HING ELECTRONICS (HK) LTD",
+            "score": null
+          },
+          "date": {
+            "doc": "2026-06-22",
+            "bank": "2026-06-22",
+            "gap_days": 0
+          },
+          "bank_line": {
+            "amount": 88000.0,
+            "currency": "HKD",
+            "direction": "CR",
+            "date": "2026-06-22",
+            "counterparty": "KIN HING ELECTRONICS (HK) LTD",
+            "details": "INWARD CREDIT  KIN HING ELECTRONICS (HK) LTD"
+          }
+        }
+      },
+      {
+        "line_id": "BL0015",
+        "confidence": 0.7592,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.886,
+          "name": 0.303
+        },
+        "gap_days": 2,
+        "evidence": {
+          "amount": {
+            "doc": "HKD 88,000.00",
+            "bank": "HKD 88,000.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 0.303,
+            "matched_against": "KIN HING ENTERPRISE LTD",
+            "counterparty_doc": "Kin Hing Electronics HK"
+          },
+          "reference": {
+            "doc": "TTHK-2606-4410",
+            "bank": "INWARD CREDIT  KIN HING ENTERPRISE LTD",
+            "score": null
+          },
+          "date": {
+            "doc": "2026-06-22",
+            "bank": "2026-06-24",
+            "gap_days": 2
+          },
+          "bank_line": {
+            "amount": 88000.0,
+            "currency": "HKD",
+            "direction": "CR",
+            "date": "2026-06-24",
+            "counterparty": "KIN HING ENTERPRISE LTD",
+            "details": "INWARD CREDIT  KIN HING ENTERPRISE LTD"
+          }
+        }
+      },
+      {
+        "line_id": "BL0001",
+        "confidence": 0.0586,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.0,
+          "name": 0.19
+        },
+        "gap_days": -14,
+        "evidence": {
+          "amount": {
+            "doc": "HKD 88,000.00",
+            "bank": "HKD 12,500.00",
+            "fx_explained": false,
+            "pct": 0.8579545454545454
+          },
+          "name": {
+            "score": 0.19,
+            "matched_against": "INWARD FPS PAYMENT  WONG TAI SIN TRADING CO",
+            "counterparty_doc": "Kin Hing Electronics HK"
+          },
+          "reference": {
+            "doc": "TTHK-2606-4410",
+            "bank": "INWARD FPS PAYMENT  WONG TAI SIN TRADING CO",
+            "score": null
+          },
+          "date": {
+            "doc": "2026-06-22",
+            "bank": "2026-06-08",
+            "gap_days": -14
+          },
+          "bank_line": {
+            "amount": 12500.0,
+            "currency": "HKD",
+            "direction": "CR",
+            "date": "2026-06-08",
+            "counterparty": "WONG TAI SIN TRADING CO",
+            "details": "INWARD FPS PAYMENT  WONG TAI SIN TRADING CO"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0008.pdf",
+    "flow": "OUT",
+    "counterparty": "Ningbo Haitong Machinery Equipment",
+    "status": "Flagged",
+    "matched_bank_line_id": "BL0006",
+    "confidence_score": 0.92,
+    "reason": "BL0006 matches on reference TTHK-2606-3301 = bank TTHK26063301; amount HKD 58,400.00 matches exactly, but it posted 2026-06-15 — 14 days after the document date 2026-06-01, outside the ±7-day processing window. Confirm this is the same transaction.",
+    "subscores": {
+      "amount": 1.0,
+      "date": 0.0,
+      "name": 0.233,
+      "reference": 1.0
+    },
+    "evidence": {
+      "amount": {
+        "doc": "HKD 58,400.00",
+        "bank": "HKD 58,400.00",
+        "fx_explained": false,
+        "pct": 0.0
+      },
+      "name": {
+        "score": 0.233,
+        "matched_against": "NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455",
+        "counterparty_doc": "Ningbo Haitong Machinery Equipment"
+      },
+      "reference": {
+        "doc": "TTHK-2606-3301",
+        "bank": "TTHK26063301",
+        "score": 1.0
+      },
+      "date": {
+        "doc": "2026-06-01",
+        "bank": "2026-06-15",
+        "gap_days": 14
+      },
+      "bank_line": {
+        "amount": 58400.0,
+        "currency": "HKD",
+        "direction": "DR",
+        "date": "2026-06-15",
+        "counterparty": "NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455",
+        "details": "TT  NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0006",
+        "confidence": 0.92,
+        "ref_confirmed": true,
+        "subscores": {
+          "amount": 1.0,
+          "date": 0.0,
+          "name": 0.233,
+          "reference": 1.0
+        },
+        "gap_days": 14,
+        "evidence": {
+          "amount": {
+            "doc": "HKD 58,400.00",
+            "bank": "HKD 58,400.00",
+            "fx_explained": false,
+            "pct": 0.0
+          },
+          "name": {
+            "score": 0.233,
+            "matched_against": "NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455",
+            "counterparty_doc": "Ningbo Haitong Machinery Equipment"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3301",
+            "bank": "TTHK26063301",
+            "score": 1.0
+          },
+          "date": {
+            "doc": "2026-06-01",
+            "bank": "2026-06-15",
+            "gap_days": 14
+          },
+          "bank_line": {
+            "amount": 58400.0,
+            "currency": "HKD",
+            "direction": "DR",
+            "date": "2026-06-15",
+            "counterparty": "NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455",
+            "details": "TT  NINGBO HAITONG MACHINERY EQUIP CO  PO GW4455"
+          }
+        }
+      },
+      {
+        "line_id": "BL0009",
+        "confidence": 0.3748,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.0,
+          "name": 0.2,
+          "reference": 0.957
+        },
+        "gap_days": 16,
+        "evidence": {
+          "amount": {
+            "doc": "HKD 58,400.00",
+            "bank": "HKD 327,600.00",
+            "fx_explained": false,
+            "pct": 4.609589041095891
+          },
+          "name": {
+            "score": 0.2,
+            "matched_against": "DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489",
+            "counterparty_doc": "Ningbo Haitong Machinery Equipment"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3301",
+            "bank": "TTHK26063320",
+            "score": 0.957
+          },
+          "date": {
+            "doc": "2026-06-01",
+            "bank": "2026-06-17",
+            "gap_days": 16
+          },
+          "bank_line": {
+            "amount": 327600.0,
+            "currency": "HKD",
+            "direction": "DR",
+            "date": "2026-06-17",
+            "counterparty": "DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489",
+            "details": "TT PYMT  DONGGUAN PRECISION HW MFG  FX@7.80  PO GW4489"
+          }
+        }
+      },
+      {
+        "line_id": "BL0002",
+        "confidence": 0.2787,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.514,
+          "name": 0.2,
+          "reference": 0.462
+        },
+        "gap_days": 8,
+        "evidence": {
+          "amount": {
+            "doc": "HKD 58,400.00",
+            "bank": "HKD 4,280.00",
+            "fx_explained": false,
+            "pct": 0.9267123287671233
+          },
+          "name": {
+            "score": 0.2,
+            "matched_against": "CLP POWER HK  ELECTRICITY",
+            "counterparty_doc": "Ningbo Haitong Machinery Equipment"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3301",
+            "bank": "CLP0609",
+            "score": 0.462
+          },
+          "date": {
+            "doc": "2026-06-01",
+            "bank": "2026-06-09",
+            "gap_days": 8
+          },
+          "bank_line": {
+            "amount": 4280.0,
+            "currency": "HKD",
+            "direction": "DR",
+            "date": "2026-06-09",
+            "counterparty": "CLP POWER HK  ELECTRICITY",
+            "details": "AUTOPAY  CLP POWER HK  ELECTRICITY"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "receipt_id": "tt_0009.pdf",
+    "flow": "OUT",
+    "counterparty": "Suzhou New Energy Technology",
+    "status": "Unmatched",
+    "matched_bank_line_id": null,
+    "confidence_score": 0.1934,
+    "reason": "No bank line within ±7 days matches USD ~15,000.00 for 'Suzhou New Energy Technology'.",
+    "subscores": {
+      "amount": 0.0,
+      "date": 0.6,
+      "name": 0.179
+    },
+    "evidence": {
+      "amount": {
+        "doc": "USD 15,000.00",
+        "bank": "USD 30,930.00",
+        "fx_explained": false,
+        "pct": 1.062
+      },
+      "name": {
+        "score": 0.179,
+        "matched_against": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+        "counterparty_doc": "Suzhou New Energy Technology"
+      },
+      "reference": {
+        "doc": "TTHK-2606-3390",
+        "bank": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+        "score": null
+      },
+      "date": {
+        "doc": "2026-06-28",
+        "bank": "2026-06-21",
+        "gap_days": -7
+      },
+      "bank_line": {
+        "amount": 30930.0,
+        "currency": "USD",
+        "direction": "DR",
+        "date": "2026-06-21",
+        "counterparty": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+        "details": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS"
+      }
+    },
+    "candidates": [
+      {
+        "line_id": "BL0012",
+        "confidence": 0.1934,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.6,
+          "name": 0.179
+        },
+        "gap_days": -7,
+        "evidence": {
+          "amount": {
+            "doc": "USD 15,000.00",
+            "bank": "USD 30,930.00",
+            "fx_explained": false,
+            "pct": 1.062
+          },
+          "name": {
+            "score": 0.179,
+            "matched_against": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "counterparty_doc": "Suzhou New Energy Technology"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3390",
+            "bank": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "score": null
+          },
+          "date": {
+            "doc": "2026-06-28",
+            "bank": "2026-06-21",
+            "gap_days": -7
+          },
+          "bank_line": {
+            "amount": 30930.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-21",
+            "counterparty": "GUANGZHOU HAOYU PLASTIC PRODUCTS",
+            "details": "OUTWARD REMITTANCE  GUANGZHOU HAOYU PLASTIC PRODUCTS"
+          }
+        }
+      },
+      {
+        "line_id": "BL0008",
+        "confidence": 0.1657,
+        "ref_confirmed": false,
+        "subscores": {
+          "amount": 0.0,
+          "date": 0.171,
+          "name": 0.2,
+          "reference": 0.286
+        },
+        "gap_days": -12,
+        "evidence": {
+          "amount": {
+            "doc": "USD 15,000.00",
+            "bank": "USD 95,000.00",
+            "fx_explained": false,
+            "pct": 5.333333333333333
+          },
+          "name": {
+            "score": 0.2,
+            "matched_against": "MITA ELEC COMPONENTS  PO GW4478",
+            "counterparty_doc": "Suzhou New Energy Technology"
+          },
+          "reference": {
+            "doc": "TTHK-2606-3390",
+            "bank": "LC77120",
+            "score": 0.286
+          },
+          "date": {
+            "doc": "2026-06-28",
+            "bank": "2026-06-16",
+            "gap_days": -12
+          },
+          "bank_line": {
+            "amount": 95000.0,
+            "currency": "USD",
+            "direction": "DR",
+            "date": "2026-06-16",
+            "counterparty": "MITA ELEC COMPONENTS  PO GW4478",
+            "details": "IMPORT LC SETTLEMENT  MITA ELEC COMPONENTS  PO GW4478"
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "lc_pair.pdf": {
+    "source_file": "lc_pair.pdf",
+    "document_type": "LC",
+    "reference_number": "LC-HSBC-90021",
+    "transaction_date": "2026-06-10",
+    "amount": 120000.0,
+    "currency": "USD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "Zhongshan Brightway Lighting Co., Ltd.",
+      "name_normalized": "Zhongshan Brightway Lighting"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "Bank of China, Zhongshan (中国银行中山分行)",
+    "purpose_narrative": "Documentary credit — LED lighting fixtures (PO GW-4600)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$120,000.00\nBENEFICIARY: Zhongshan Brightway Lighting Co., Ltd.\nLC/REF: LC-HSBC-90021\nVALUE DATE: 2026-06-10",
+    "extraction_engine": "offline-demo-stub"
+  },
+  "tt_pair.pdf": {
+    "source_file": "tt_pair.pdf",
+    "document_type": "TT",
+    "reference_number": "LC-HSBC-90021",
+    "transaction_date": "2026-06-13",
+    "amount": 108000.0,
+    "currency": "USD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "Zhongshan Brightway Trading Co., Ltd.",
+      "name_normalized": "Zhongshan Brightway Trading"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "Bank of China, Zhongshan (中国银行中山分行)",
+    "purpose_narrative": "Payment against LC-HSBC-90021 (PO GW-4600)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$108,000.00\nBENEFICIARY: Zhongshan Brightway Trading Co., Ltd.\nLC/REF: LC-HSBC-90021\nVALUE DATE: 2026-06-13",
+    "extraction_engine": "offline-demo-stub"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "tt_0008.pdf": "The 14-day delay between the document date (2026-06-01) and the bank posting date (2026-06-15) is likely due to a bank processing or execution delay. Because the amount of HKD 58,400.00 and reference TTHK-2606-3301 match, this transaction should be manually approved.",
+  "tt_0009.pdf": "The transaction for USD 15,000.00 to Suzhou New Energy Technology is likely missing from the bank feed or has not yet been processed, as the system's best match is an unrelated payment of USD 30,930.00 to a different counterparty. Verify if the USD 15,000.00 payment was successfully executed on or after June 28, 2026, and check for updated bank statements.",
+  "tt_0004.pdf": "The discrepancy is likely caused by the inclusion of an outstanding balance or additional fees of USD 930.00 added to the original USD 30,000.00 document amount for the same counterparty. Please verify the invoice details or payment instructions to confirm the extra USD 930.00 and manually approve the match.",
+  "tt_0007.pdf": "The system flagged this due to a similar HKD 88,000.00 transaction on 2026-06-24 for Kin Hing Enterprise Ltd (BL0015). Recommend manually matching the document to BL0013 on 2026-06-22, which perfectly aligns by date, amount, and counterparty name."
+}

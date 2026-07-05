@@ -1,0 +1,246 @@
+{
+  "account_holder": "Gainwise Trading (HK) Limited",
+  "currency_opening": true,
+  "documents": [
+    {
+      "source_file": "tt_0001.pdf",
+      "document_type": "TT",
+      "language": "ja",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "TTJP-2606-0091",
+        "transaction_date": "2026-06-10",
+        "amount": 5200000.0,
+        "currency": "JPY",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Yamada Precision Industry"
+      },
+      "expected_reconciliation": {
+        "status": "Matched",
+        "trick": null,
+        "matched_bank_line_ids": [
+          "BL0004"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "tt_0002.pdf",
+      "document_type": "TT",
+      "language": "zh",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "DH20260615",
+        "transaction_date": "2026-06-15",
+        "amount": 680000.0,
+        "currency": "CNY",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Shenzhen Huaqiang Electronics"
+      },
+      "expected_reconciliation": {
+        "status": "Matched",
+        "trick": null,
+        "matched_bank_line_ids": [
+          "BL0007"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "tt_0003.pdf",
+      "document_type": "TT",
+      "language": "en",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "TTHK-2606-3320",
+        "transaction_date": "2026-06-17",
+        "amount": 42000.0,
+        "currency": "USD",
+        "fx_rate": 7.8,
+        "amount_local": 327600.0,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Dongguan Precision Hardware Manufacturing"
+      },
+      "expected_reconciliation": {
+        "status": "Matched",
+        "trick": "FX: USD document settled as HKD at 7.80",
+        "matched_bank_line_ids": [
+          "BL0009"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "tt_0004.pdf",
+      "document_type": "TT",
+      "language": "en",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "TTHK-2606-3357",
+        "transaction_date": "2026-06-20",
+        "amount": 30000.0,
+        "currency": "USD",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Guangzhou Haoyu Plastics"
+      },
+      "expected_reconciliation": {
+        "status": "Flagged",
+        "trick": "amount 3.1% higher than doc, no FX rate on file",
+        "matched_bank_line_ids": [
+          "BL0012"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "lc_0005.pdf",
+      "document_type": "LC",
+      "language": "en",
+      "direction": "IN",
+      "expected_fields": {
+        "reference_number": "LC-SCB-8823166",
+        "transaction_date": "2026-06-05",
+        "amount": 120000.0,
+        "currency": "USD",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Li Fung Trading",
+        "beneficiary_normalized": "Gainwise Trading HK"
+      },
+      "expected_reconciliation": {
+        "status": "Matched",
+        "trick": "LC + fuzzy name (Li & Fung Trdg) + 6-day lag",
+        "matched_bank_line_ids": [
+          "BL0003"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "tt_0006.pdf",
+      "document_type": "TT",
+      "language": "zh",
+      "direction": "IN",
+      "expected_fields": {
+        "reference_number": "GZ20260618",
+        "transaction_date": "2026-06-18",
+        "amount": 355000.0,
+        "currency": "CNY",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Guangzhou Shengshi Trading",
+        "beneficiary_normalized": "Gainwise Trading HK"
+      },
+      "expected_reconciliation": {
+        "status": "Matched",
+        "trick": null,
+        "matched_bank_line_ids": [
+          "BL0010"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "tt_0007.pdf",
+      "document_type": "TT",
+      "language": "zh",
+      "direction": "IN",
+      "expected_fields": {
+        "reference_number": "TTHK-2606-4410",
+        "transaction_date": "2026-06-22",
+        "amount": 88000.0,
+        "currency": "HKD",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Kin Hing Electronics HK",
+        "beneficiary_normalized": "Gainwise Trading HK"
+      },
+      "expected_reconciliation": {
+        "status": "Flagged",
+        "trick": "two HKD 88,000 credits within window, similar names",
+        "matched_bank_line_ids": [
+          "BL0013"
+        ],
+        "competitor_bank_line_ids": [
+          "BL0015"
+        ]
+      }
+    },
+    {
+      "source_file": "tt_0008.pdf",
+      "document_type": "TT",
+      "language": "en",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "TTHK-2606-3301",
+        "transaction_date": "2026-06-01",
+        "amount": 58400.0,
+        "currency": "HKD",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Ningbo Haitong Machinery Equipment"
+      },
+      "expected_reconciliation": {
+        "status": "Flagged",
+        "trick": "ref+amount match but 14 days out, outside 7-day window",
+        "matched_bank_line_ids": [
+          "BL0006"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "tt_0009.pdf",
+      "document_type": "TT",
+      "language": "en",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "TTHK-2606-3390",
+        "transaction_date": "2026-06-28",
+        "amount": 15000.0,
+        "currency": "USD",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Suzhou New Energy Technology"
+      },
+      "expected_reconciliation": {
+        "status": "Unmatched",
+        "trick": "no corresponding bank line exists",
+        "matched_bank_line_ids": [],
+        "competitor_bank_line_ids": []
+      }
+    },
+    {
+      "source_file": "lc_0010.pdf",
+      "document_type": "LC",
+      "language": "ja",
+      "direction": "OUT",
+      "expected_fields": {
+        "reference_number": "LC-BOCHK-77120",
+        "transaction_date": "2026-06-14",
+        "amount": 95000.0,
+        "currency": "USD",
+        "fx_rate": null,
+        "amount_local": null,
+        "remitter_normalized": "Gainwise Trading HK",
+        "beneficiary_normalized": "Mita Electric Components"
+      },
+      "expected_reconciliation": {
+        "status": "Matched",
+        "trick": null,
+        "matched_bank_line_ids": [
+          "BL0008"
+        ],
+        "competitor_bank_line_ids": []
+      }
+    }
+  ]
+}

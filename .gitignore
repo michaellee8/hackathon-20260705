@@ -1,0 +1,24 @@
+# Secrets — NEVER commit
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Transient runtime artifacts
+data/_uploads/
+data/annotated/xcheck_*.png
+data/_statement_annotated.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# dev scratch
+data/annotated/*_check.png
+data/annotated/*_test.png
+.claude/settings.local.json

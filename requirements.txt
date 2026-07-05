@@ -1,0 +1,9 @@
+# Gainwise TT/LC parser + reconciliation — tested on Python 3.12
+anthropic>=0.116        # Claude vision extraction (model: claude-opus-4-8)
+streamlit>=1.58         # browser demo UI
+pandas>=2.2             # dataframes / statement + outputs
+openpyxl>=3.1           # read/write the .xlsx bank statement
+rapidfuzz>=3.14         # fuzzy counterparty-name matching
+PyMuPDF>=1.28           # render/rasterize PDF pages (data generation)
+Pillow>=10.0            # render the scanned-look document images
+numpy>=1.26             # light image grain in data generation (optional)

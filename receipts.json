@@ -1,0 +1,242 @@
+[
+  {
+    "source_file": "lc_0005.pdf",
+    "document_type": "LC",
+    "reference_number": "LC-SCB-8823166",
+    "transaction_date": "2026-06-05",
+    "amount": 120000.0,
+    "currency": "USD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Li & Fung (Trading) Limited",
+      "name_normalized": "Li Fung Trading"
+    },
+    "beneficiary": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "remitting_bank": "Standard Chartered Bank (Hong Kong) Limited",
+    "beneficiary_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "purpose_narrative": "Documentary credit settlement — export of consumer goods (INV-GW-2026-0771)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$120,000.00\nREMITTER: Li & Fung (Trading) Limited\nBENEFICIARY: Gainwise Trading (HK) Limited\nLC NUMBER: LC-SCB-8823166\nVALUE DATE: 2026-06-05\nPURPOSE: Documentary credit settlement — export of consumer goods (INV-GW-2026-0771)",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "lc_0010.pdf",
+    "document_type": "LC",
+    "reference_number": "LC-BOCHK-77120",
+    "transaction_date": "2026-06-14",
+    "amount": 95000.0,
+    "currency": "USD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "三田電機部品株式会社",
+      "name_normalized": "Mita Electric Components"
+    },
+    "remitting_bank": "中國銀行(香港) (Bank of China Hong Kong)",
+    "beneficiary_bank": "Mizuho Bank, Ltd. / みずほ銀行",
+    "purpose_narrative": "輸入信用状決済 / Import LC settlement — electronic modules (PO GW-4478)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$95,000.00\nREMITTER: Gainwise Trading (HK) Limited\nBENEFICIARY: 三田電機部品株式会社\nLC NUMBER: LC-BOCHK-77120\nVALUE DATE: 2026-06-14\nPURPOSE: 輸入信用状決済 / Import LC settlement — electronic modules (PO GW-4478)",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0001.pdf",
+    "document_type": "TT",
+    "reference_number": "TTJP-2606-0091",
+    "transaction_date": "2026-06-10",
+    "amount": 5200000.0,
+    "currency": "JPY",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "山田精密工業株式会社",
+      "name_normalized": "Yamada Precision Industry"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "MUFG Bank, Ltd. / 三菱UFJ銀行",
+    "purpose_narrative": "機械部品代金 / Payment for machine parts (PO GW-4471)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: JPY 5,200,000\nREMITTER: Gainwise Trading (HK) Limited\nBENEFICIARY: 山田精密工業株式会社\nOUR REFERENCE: TTJP-2606-0091\nVALUE DATE: 2026-06-10\nPURPOSE: 機械部品代金 / Payment for machine parts (PO GW-4471)",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0002.pdf",
+    "document_type": "TT",
+    "reference_number": "DH20260615",
+    "transaction_date": "2026-06-15",
+    "amount": 680000.0,
+    "currency": "CNY",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "昇威贸易(香港)有限公司",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "深圳市华强电子有限公司",
+      "name_normalized": "Shenzhen Huaqiang Electronics"
+    },
+    "remitting_bank": "香港上海滙豐銀行 (HSBC Hong Kong)",
+    "beneficiary_bank": "中国工商银行深圳分行 (ICBC Shenzhen)",
+    "purpose_narrative": "货款/电子元件采购 合同号 HT-2026-0342",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: RMB 680,000.00\nREMITTER: 昇威贸易(香港)有限公司\nBENEFICIARY: 深圳市华强电子有限公司\nOUR REFERENCE: DH20260615\nVALUE DATE: 2026-06-15\nPURPOSE: 货款/电子元件采购 合同号 HT-2026-0342",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0003.pdf",
+    "document_type": "TT",
+    "reference_number": "TTHK-2606-3320",
+    "transaction_date": "2026-06-17",
+    "amount": 42000.0,
+    "currency": "USD",
+    "fx_rate": 7.8,
+    "amount_local": 327600.0,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "東莞市精密五金製造有限公司",
+      "name_normalized": "Dongguan Precision Hardware Manufacturing"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "China Construction Bank, Dongguan (中国建设银行东莞分行)",
+    "purpose_narrative": "Payment for hardware components / 五金配件货款 (PO GW-4489)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$42,000.00\nFX RATE: 1 USD = 7.8000 HKD\nREMITTER: Gainwise Trading (HK) Limited\nBENEFICIARY: 東莞市精密五金製造有限公司\nOUR REFERENCE: TTHK-2606-3320\nVALUE DATE: 2026-06-17\nPURPOSE: Payment for hardware components / 五金配件货款 (PO GW-4489)",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0004.pdf",
+    "document_type": "TT",
+    "reference_number": "TTHK-2606-3357",
+    "transaction_date": "2026-06-20",
+    "amount": 30000.0,
+    "currency": "USD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "广州市浩宇塑胶制品有限公司",
+      "name_normalized": "Guangzhou Haoyu Plastics"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "China Merchants Bank, Guangzhou (招商银行广州分行)",
+    "purpose_narrative": "Payment for plastic moulded parts (PO GW-4501)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$30,000.00\nREMITTER: Gainwise Trading (HK) Limited\nBENEFICIARY: 广州市浩宇塑胶制品有限公司\nOUR REFERENCE: TTHK-2606-3357\nVALUE DATE: 2026-06-20\nPURPOSE: Payment for plastic moulded parts (PO GW-4501)",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0006.pdf",
+    "document_type": "TT",
+    "reference_number": "GZ20260618",
+    "transaction_date": "2026-06-18",
+    "amount": 355000.0,
+    "currency": "CNY",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "广州盛世商贸有限公司",
+      "name_normalized": "Guangzhou Shengshi Trading"
+    },
+    "beneficiary": {
+      "name_original": "昇威贸易(香港)有限公司",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "remitting_bank": "中国工商银行广州分行 (ICBC Guangzhou)",
+    "beneficiary_bank": "中國銀行(香港) (Bank of China Hong Kong)",
+    "purpose_narrative": "货款汇入 订单号 SO-2026-0208",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: RMB 355,000.00\nREMITTER: 广州盛世商贸有限公司\nBENEFICIARY: 昇威贸易(香港)有限公司\nOUR REFERENCE: GZ20260618\nVALUE DATE: 2026-06-18\nPURPOSE: 货款汇入 订单号 SO-2026-0208",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0007.pdf",
+    "document_type": "TT",
+    "reference_number": "TTHK-2606-4410",
+    "transaction_date": "2026-06-22",
+    "amount": 88000.0,
+    "currency": "HKD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "建興電子(香港)有限公司",
+      "name_normalized": "Kin Hing Electronics HK"
+    },
+    "beneficiary": {
+      "name_original": "昇威貿易(香港)有限公司",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "remitting_bank": "恒生銀行 (Hang Seng Bank)",
+    "beneficiary_bank": "香港上海滙豐銀行 (HSBC Hong Kong)",
+    "purpose_narrative": "貨款 / Payment for order SO-2026-0215",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: HK$88,000.00\nREMITTER: 建興電子(香港)有限公司\nBENEFICIARY: 昇威貿易(香港)有限公司\nOUR REFERENCE: TTHK-2606-4410\nVALUE DATE: 2026-06-22\nPURPOSE: 貨款 / Payment for order SO-2026-0215",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0008.pdf",
+    "document_type": "TT",
+    "reference_number": "TTHK-2606-3301",
+    "transaction_date": "2026-06-01",
+    "amount": 58400.0,
+    "currency": "HKD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "寧波海通機械設備有限公司",
+      "name_normalized": "Ningbo Haitong Machinery Equipment"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "Bank of China, Ningbo (中国银行宁波分行)",
+    "purpose_narrative": "Deposit for machinery order (PO GW-4455)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: HK$58,400.00\nREMITTER: Gainwise Trading (HK) Limited\nBENEFICIARY: 寧波海通機械設備有限公司\nOUR REFERENCE: TTHK-2606-3301\nVALUE DATE: 2026-06-01\nPURPOSE: Deposit for machinery order (PO GW-4455)",
+    "extraction_engine": "offline-demo-stub"
+  },
+  {
+    "source_file": "tt_0009.pdf",
+    "document_type": "TT",
+    "reference_number": "TTHK-2606-3390",
+    "transaction_date": "2026-06-28",
+    "amount": 15000.0,
+    "currency": "USD",
+    "fx_rate": null,
+    "amount_local": null,
+    "remitter": {
+      "name_original": "Gainwise Trading (HK) Limited",
+      "name_normalized": "Gainwise Trading HK"
+    },
+    "beneficiary": {
+      "name_original": "蘇州新能源科技有限公司",
+      "name_normalized": "Suzhou New Energy Technology"
+    },
+    "remitting_bank": "The Hongkong and Shanghai Banking Corporation Ltd.",
+    "beneficiary_bank": "China Construction Bank, Suzhou (中国建设银行苏州分行)",
+    "purpose_narrative": "Advance payment for solar components (PO GW-4512)",
+    "extraction_confidence": "high",
+    "raw_excerpt": "AMOUNT: US$15,000.00\nREMITTER: Gainwise Trading (HK) Limited\nBENEFICIARY: 蘇州新能源科技有限公司\nOUR REFERENCE: TTHK-2606-3390\nVALUE DATE: 2026-06-28\nPURPOSE: Advance payment for solar components (PO GW-4512)",
+    "extraction_engine": "offline-demo-stub"
+  }
+]
